@@ -1,0 +1,58 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="Site1.master.cs" Inherits="CRUDWeb.Site1" %>
+<!DOCTYPE html>
+<html lang="es">
+<head runat="server">
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description"
+        content="Sistema de administración de usuarios con ASP.NET Web Forms." />
+    <meta name="author" content="Estudiante de HPA" />
+
+    <title>Administración de usuarios</title>
+
+    <link
+        href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+        rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+        crossorigin="anonymous" />
+</head>
+<body class="bg-light">
+    <form id="form1" runat="server">
+
+        <header class="bg-dark text-white">
+            <nav class="container py-3 d-flex flex-wrap gap-3 align-items-center"
+                aria-label="Menú principal">
+
+                <span class="fs-4 fw-bold me-auto">Administración de usuarios</span>
+
+                <asp:HyperLink
+                    ID="lnkUsuarios"
+                    runat="server"
+                    NavigateUrl="~/pages/Index.aspx"
+                    CssClass="btn btn-outline-light"
+                    Text="Lista de usuarios" />
+
+                <asp:HyperLink
+                    ID="lnkFormulario"
+                    runat="server"
+                    NavigateUrl="~/pages/Crud.aspx"
+                    CssClass="btn btn-primary"
+                    Text="Nuevo usuario" />
+
+            </nav>
+        </header>
+
+        <main class="container py-4">
+            <asp:ContentPlaceHolder
+                ID="ContenidoPrincipal"
+                runat="server">
+            </asp:ContentPlaceHolder>
+        </main>
+
+        <footer class="container border-top py-3 text-secondary">
+            Proyecto HPA · ASP.NET Web Forms
+        </footer>
+
+    </form>
+</body>
+</html>
